@@ -1088,6 +1088,13 @@ summary:focus-visible {
   font-size: 14px;
 }
 
+.legal-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
 .footer-note {
   text-align: right;
 }
