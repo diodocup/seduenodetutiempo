@@ -215,51 +215,89 @@ export const SITE_CONTENT = {
       "Esperas una receta automática que elimine por completo el criterio personal.",
     ],
   },
+  // Copiado a mano de la ficha de Amazon.es (todas las ediciones). No se
+  // actualiza solo: cuando cambien la nota o el número de valoraciones en
+  // Amazon, cambia "rating", "count" y "checkedOn" aquí.
   amazonReviews: {
+    rating: "5,0",
+    count: 9,
+    checkedOn: "2 de diciembre de 2026",
+    url:
+      "https://www.amazon.es/DUE%C3%91O-TIEMPO-convertir-patrimonio-inversi%C3%B3n-ebook/dp/B0GKSF97GS#customerReviews",
     items: [
       {
         title:
           "Muy recomendable si buscas una guía clara, práctica y adaptada a España",
-        meta: "19 abril 2026",
+        author: "Alicia E.",
+        date: "19 abril 2026",
+        format: "Tapa blanda",
+        verified: true,
         text:
           "Está escrito de una forma muy clara, directa y fácil de seguir, sin tecnicismos innecesarios ni tono de gurú. Lo que más me ha gustado es que no se queda en ideas genéricas o copiadas del mercado americano, sino que está muy enfocado a la realidad española: vivienda, fiscalidad, pensiones, fondos indexados, deuda, ahorro, etc.",
       },
       {
+        title: "El libro que ojalá hubiera leído hace veinte años",
+        author: "Rubén",
+        date: "8 junio 2026",
+        format: "Tapa blanda",
+        verified: true,
+        text:
+          "Lo compré con algo de vergüenza, la verdad. Siempre pensé que las finanzas no eran para mí. [...] Lo que más me ha abierto los ojos es entender que tener el dinero \"a salvo\" en la cuenta me estaba empobreciendo poco a poco por culpa de la inflación. [...] Lo terminé con algo que antes no tenía: un plan, y la sensación de que controlar mi dinero está a mi alcance. Ya he abierto mi primera cuenta para empezar a invertir. Si eres de los que piensa que esto \"no es para ti\", empieza por aquí.",
+      },
+      {
         title:
           "Querrás seguir leyendo; nunca pensé que diría eso de un libro sobre ahorro e inversión.",
-        meta: "11 abril 2026",
+        author: "Cliente de Amazon",
+        date: "11 abril 2026",
+        format: "Versión Kindle",
+        verified: true,
         text:
           "Es normal que una novela de suspense te mantenga enganchado a sus páginas y quieras seguir leyendo, pero tiene mérito que sea capaz de hacerlo un libro sobre estrategias de ahorro e inversión y... con este libro, querrás seguir aprendiendo según vayas avanzando sus páginas. Escrito y explicado de forma sencilla y al grano, aporta una forma pragmática y aplicada de establecer tu estrategia de inversión y ahorro.",
       },
       {
-        title: "Educación financiera",
-        meta: "13 abril 2026",
-        text:
-          "Me ha gustado mucho. El autor nos muestra una educacion financiera muy interesante para aprender y reflexionar. La palabra \"tiempo\" lo define todo. Recomiendo su lectura",
-      },
-      {
-        title: "Manual de principio a fin, un 10",
-        meta: "7 abril 2026",
-        text:
-          "Lo lleva a las situaciones más cotidianas de cualquier tipo de persona, independientemente de si eres un experto en inversión, estás iniciándote o quieres empezar sin haber estudiado nada al respecto. Es una guía fundamental para tomar el control de tu situación financiera.",
-      },
-      {
         title: "Una guía que todo el mundo debería leer",
-        meta: "29 abril 2026",
+        author: "Miguel A.",
+        date: "29 abril 2026",
+        format: "Tapa blanda",
+        verified: true,
         text:
           "Lo que más me ha gustado es que está muy centrado en la realidad de España. No es el típico contenido adaptado de fuera, sino que habla de vivienda, fiscalidad, ahorro o inversión con ejemplos que encajan con lo que vivimos aquí.",
       },
       {
         title: "Una guía clara para empezar a tomar mejores decisiones financieras",
-        meta: "24 abril 2026",
+        author: "Luis R.",
+        date: "24 abril 2026",
+        format: "Tapa blanda",
+        verified: true,
         text:
-          "Es un libro directo, bien estructurado y fácil de leer para quien quiere poner orden en sus finanzas personales.",
+          "Es un libro directo, bien estructurado y fácil de leer para quien quiere poner orden en sus finanzas personales. Lo que más me ha gustado es que no se queda solo en consejos superficiales de ahorrar un poco más o gastar menos, sino que entra en temas importantes como construir patrimonio, invertir con criterio, entender la deuda o valorar mejor decisiones grandes como comprar una vivienda.",
       },
       {
         title: "Claro y conciso",
-        meta: "14 mayo 2026",
+        author: "José P.",
+        date: "14 mayo 2026",
+        format: "Versión Kindle",
+        verified: true,
         text:
           "Un libro claro que va al grano, te explica el porqué invertir y como hacerlo, genera una base para que tú mismo seas capaz de ver que el dinero parado no sirve de nada y te da unas pinceladas de por donde caminar. No es el típico libro vendehumos que te promete ser rico en 30 días.",
+      },
+      {
+        title: "Manual de principio a fin, un 10",
+        author: "Santiago",
+        date: "7 abril 2026",
+        format: "Versión Kindle",
+        verified: false,
+        text:
+          "Este autor sabe lo que dice y mucho. Lo lleva a las situaciones más cotidianas de cualquier tipo de persona, independientemente de si eres un experto en inversión, estás iniciándote o quieres empezar sin haber estudiado nada al respecto. Es una guía fundamental para tomar el control de tu situación financiera.",
+      },
+      {
+        title: "Educación financiera",
+        author: "Cliente de Amazon",
+        date: "13 abril 2026",
+        format: "Tapa blanda",
+        verified: true,
+        text:
+          "Me ha gustado mucho. El autor nos muestra una educacion financiera muy interesante para aprender y reflexionar. La palabra \"tiempo\" lo define todo. Recomiendo su lectura",
       },
     ],
   },
