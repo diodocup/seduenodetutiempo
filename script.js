@@ -1,4 +1,4 @@
-import { SITE_CONTENT } from "./content.js?v=20261202-1";
+import { SITE_CONTENT } from "./content.js?v=20261202-2";
 
 function renderParagraphs(items) {
   return items.map((item) => `<p>${item}</p>`).join("");

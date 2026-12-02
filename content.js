@@ -236,6 +236,15 @@ export const SITE_CONTENT = {
           "Está escrito de una forma muy clara, directa y fácil de seguir, sin tecnicismos innecesarios ni tono de gurú. Lo que más me ha gustado es que no se queda en ideas genéricas o copiadas del mercado americano, sino que está muy enfocado a la realidad española: vivienda, fiscalidad, pensiones, fondos indexados, deuda, ahorro, etc.",
       },
       {
+        title: "El libro que ojalá hubiera leído hace veinte años",
+        author: "Rubén",
+        date: "8 junio 2026",
+        format: "Tapa blanda",
+        verified: true,
+        text:
+          "Lo compré con algo de vergüenza, la verdad. Siempre pensé que las finanzas no eran para mí. [...] Lo que más me ha abierto los ojos es entender que tener el dinero \"a salvo\" en la cuenta me estaba empobreciendo poco a poco por culpa de la inflación. [...] Lo terminé con algo que antes no tenía: un plan, y la sensación de que controlar mi dinero está a mi alcance. Ya he abierto mi primera cuenta para empezar a invertir. Si eres de los que piensa que esto \"no es para ti\", empieza por aquí.",
+      },
+      {
         title:
           "Querrás seguir leyendo; nunca pensé que diría eso de un libro sobre ahorro e inversión.",
         author: "Cliente de Amazon",
