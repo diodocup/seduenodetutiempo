@@ -1,4 +1,4 @@
-import { SITE_CONTENT } from "./content.js?v=20260621-1";
+import { SITE_CONTENT } from "./content.js?v=20261202-1";
 
 function renderParagraphs(items) {
   return items.map((item) => `<p>${item}</p>`).join("");
@@ -92,11 +92,30 @@ function renderTestimonials(items) {
           </div>
           <h3>${item.title}</h3>
           <p class="testimonial-excerpt">"${item.text}"</p>
-          <p class="testimonial-meta">${item.meta}</p>
+          <p class="testimonial-meta">
+            <span class="testimonial-author">${item.author}</span>
+            ${item.verified ? '<span class="testimonial-verified">Compra verificada</span>' : ""}
+          </p>
+          <p class="testimonial-detail">Amazon.es · ${item.date} · ${item.format}</p>
         </article>
       `
     )
     .join("");
+}
+
+const STAR_SVG =
+  '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.25l3.02 6.12 6.75.98-4.88 4.76 1.15 6.72L12 17.65 5.96 20.83l1.15-6.72L2.23 9.35l6.75-.98L12 2.25z"/></svg>';
+
+function renderReviewSummary(reviews) {
+  return `
+    <span class="review-summary-stars" aria-hidden="true">${STAR_SVG.repeat(5)}</span>
+    <span class="review-summary-score">${reviews.rating} de 5</span>
+    <span class="review-summary-count">${reviews.count} valoraciones en Amazon ›</span>
+  `;
+}
+
+function renderReviewSource(reviews) {
+  return `Reseñas publicadas por compradores en Amazon.es, copiadas tal cual (extractos). Nota media y número de valoraciones a ${reviews.checkedOn}.`;
 }
 
 function renderTestimonialDots(items) {
@@ -320,6 +339,16 @@ function hydrate() {
   );
   document.getElementById("testimonial-track").innerHTML = renderTestimonials(
     SITE_CONTENT.amazonReviews.items
+  );
+  const reviewSummary = document.getElementById("review-summary");
+  reviewSummary.innerHTML = renderReviewSummary(SITE_CONTENT.amazonReviews);
+  reviewSummary.href = SITE_CONTENT.amazonReviews.url;
+  reviewSummary.setAttribute(
+    "aria-label",
+    `Valoración media ${SITE_CONTENT.amazonReviews.rating} de 5 en Amazon, ${SITE_CONTENT.amazonReviews.count} valoraciones. Ver en Amazon`
+  );
+  document.getElementById("review-source").textContent = renderReviewSource(
+    SITE_CONTENT.amazonReviews
   );
   document.getElementById("testimonial-dots").innerHTML = renderTestimonialDots(
     SITE_CONTENT.amazonReviews.items
